@@ -13,7 +13,7 @@ A GPT-style, character-level language model built **from scratch in PyTorch**: c
 
 That is a **37% reduction** in validation loss over the baseline. Training takes about 3.5 minutes on a free Colab T4 GPU.
 
-![Loss curve](results/loss_curve.png)
+
 
 ### Sample output (prompt: `ROMEO:`, temperature 0.8)
 
