@@ -14,7 +14,7 @@ A GPT-style, character-level language model built **from scratch in PyTorch**: c
 
 The best model cuts validation loss by **40%** against the bigram baseline. The baseline model trains in about 3.5 minutes on a free Colab T4 GPU; the wide one takes about 9 minutes.
 
-![Training curve](results/loss_curve.png)
+
 
 ### Sample output (wide model, prompt `ROMEO:`, temperature 0.8)
 
